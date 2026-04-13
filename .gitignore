@@ -1,0 +1,7 @@
+.next
+node_modules
+.npm-cache
+out
+dist
+.DS_Store
+*.log
