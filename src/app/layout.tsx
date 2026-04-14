@@ -9,13 +9,13 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "물타기/불타기 시뮬레이터 | 평균단가 계산 투자 도구",
+  title: "Stock Tool | 투자 계산 도구 모음",
   description:
-    "현재 평단가와 수량, 추가 매수 가격을 입력해 평균단가와 손익 변화를 즉시 확인하세요.",
+    "물타기/불타기 시뮬레이터를 시작으로 배당, 적정가, 복리 계산기까지 확장 가능한 투자 도구 모음입니다.",
   openGraph: {
-    title: "물타기/불타기 시뮬레이터",
+    title: "Stock Tool",
     description:
-      "추가 매수 전후의 평균단가, 평가손익, 손익분기점 변화를 한 화면에서 확인할 수 있는 투자 도구입니다.",
+      "여러 투자 계산기를 한 곳에서 관리할 수 있는 확장형 투자 도구 사이트입니다.",
     type: "website",
   },
 };
